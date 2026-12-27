@@ -4,6 +4,11 @@ A utility to read the battery status of the Eco-worthy LFP48100002 48V 100AH ser
 Generated using Claude AI. Also documented by Claude.
 
 Build using:
+gcc -Wall -O2 -o read_batts2 read_batts2.c
+
+Run as:
+./read_batts2 [path to com port]    eg. /dev/ttyUSB0
+
 
 # Eco-Worthy battery RS232 protocol
 
